@@ -34,10 +34,10 @@ const styles = StyleSheet.create({
     justifyContent: 'center', 
     alignItems: 'center',     
     backgroundColor: '#f6f7fb',
-    flexDirection: 'column', // ✅ corrigé (avant tu avais 2 justifyContent)
+    flexDirection: 'column', 
   },
   header: {
-    alignItems: 'center', // ✅ ajout pour centrer le logo + texte
+    alignItems: 'center',
     marginBottom: 20,
   },
   logo: {
